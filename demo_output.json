@@ -1,0 +1,11 @@
+{
+  "question": "What is the application deadline?",
+  "retrieved": [
+    {
+      "id": "admissions:2",
+      "text": "The application deadline is 30 June.",
+      "score": 1.9836
+    }
+  ],
+  "answer": "According to the documents: The application deadline is 30 June. [admissions:2]"
+}
